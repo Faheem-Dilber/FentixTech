@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task 2</title>
+  <link rel="icon" href="favicon.jpg" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      color: #222;
+    }
+
+    
+    .hero {
+      background: linear-gradient(135deg, #e8e8e8 60%, #d8d8d8 100%);
+      padding: 60px 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 380px;
+    }
+
+    .hero-left {
+      max-width: 380px;
+    }
+
+    .hero-left img.logo {
+      width: 200px;
+      margin-bottom: 20px;
+    }
+
+    .hero-left h1 {
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .hero-left p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .store-buttons {
+      display: flex;
+      gap: 16px;
+    }
+
+    .store-buttons img {
+      height: 50px;
+      cursor: pointer;
+    }
+
+    .hero-right img {
+      width: 380px;
+    }
+
+    .channels {
+      background-color: #ebebeb;
+      padding: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .channels img {
+      width: 320px;
+    }
+
+    .channels-text {
+      text-align: center;
+      max-width: 340px;
+    }
+
+    .channels-text h2 {
+      font-size: 28px;
+      letter-spacing: 6px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .channels-text p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.8;
+    }
+
+    .messages {
+      background-color: #f5f5f5;
+      padding: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .messages-text {
+      text-align: center;
+      max-width: 320px;
+    }
+
+    .messages-text h2 {
+      font-size: 28px;
+      letter-spacing: 6px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .messages-text p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.8;
+    }
+
+    .messages img {
+      width: 360px;
+    }
+
+    .future {
+      background-color: #ebebeb;
+      padding: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .future img {
+      width: 320px;
+    }
+
+    .future-text {
+      text-align: center;
+      max-width: 340px;
+    }
+
+    .future-text h2 {
+      font-size: 28px;
+      letter-spacing: 6px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .future-text p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.8;
+    }
+
+    footer {
+      background-color: #f0f0f0;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 15px;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    footer .store-buttons {
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    footer .contact-line {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    footer .contact-line a {
+      color: #e84118;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer img.peratude {
+      width: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-left">
+      <img src="app_store.png" alt="">
+      <img class="logo" src="logo.png" alt="Catchhub Logo" />
+      <h1>Watch. Communicate. Create.</h1>
+      <p>Everything you need to socialise</p>
+      <div class="store-buttons">
+        <img src="play_store.png" alt="Available on Android App Store" />
+        <img src="app_store.png" alt="Download on the App Store" />
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="top_screens.png" alt="App Screenshots" />
+    </div>
+  </section>
+
+  <!-- CHANNELS SECTION -->
+  <section class="channels">
+    <img src="for_screens.png" alt="Channels Screenshots" />
+    <div class="channels-text">
+      <h2>CHANNELS</h2>
+      <p>
+        Enjoy the videos and music you love.<br />
+        Create your own business<br />
+        or entertainment channel.
+      </p>
+    </div>
+  </section>
+
+  <!-- MESSAGES SECTION -->
+  <section class="messages">
+    <div class="messages-text">
+      <h2>MESSAGES</h2>
+      <p>
+        Communicate seamlessly.<br />
+        Create your own professional<br />
+        or social group chat
+      </p>
+    </div>
+    <img src="sec_screens.png" alt="Messages Screenshots" />
+  </section>
+
+  <!-- IN FUTURE SECTION -->
+  <section class="future">
+    <img src="thhh_screens.png" alt="Future Screenshots" />
+    <div class="future-text">
+      <h2>IN FUTURE</h2>
+      <p>
+        Communicate seamlessly.<br />
+        Create your own professional<br />
+        or social group chat
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>For download click here:</p>
+    <div class="store-buttons">
+      <img src="play_store.png" alt="Available on Android App Store" />
+      <img src="app_store.png" alt="Download on the App Store" />
+    </div>
+    <p class="contact-line">
+      Any questions? Feel free to <a href="#">CONTACT US</a>
+    </p>
+    <img class="peratude" src="peratude.png" alt="Peratude" />
+  </footer>
+
+</body>
+</html>
